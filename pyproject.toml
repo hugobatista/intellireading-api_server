@@ -55,7 +55,7 @@ allow-direct-references = true
 api-server = "intellireading.api_server:entrypoint"
 
 [tool.uv]
-required-version = "0.11.18"
+required-version = ">=0.11.18"
 
 [dependency-groups]
 lint = [
