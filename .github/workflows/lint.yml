@@ -6,6 +6,10 @@ on:
     branches: [master, main]
     paths: 
       - '**.py'
+      - 'pyproject.toml'
+      - 'uv.lock'
+      - '.github/workflows/**'
+
       - '.github/workflows/lint.yml'
   pull_request:
     branches: [master, main]
