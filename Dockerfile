@@ -1,4 +1,4 @@
-ARG UV_VERSION=0.11.18
+ARG UV_VERSION=0.13.7
 FROM ghcr.io/astral-sh/uv:${UV_VERSION} AS uv-dist
 
 FROM python:3.13-slim AS builder
