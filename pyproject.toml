@@ -7,7 +7,7 @@ name = "intellireading-api_server"
 dynamic = ["version"]
 description = 'Intellireading-api_server is a RESTful API server that provides a way to interact with the Intellireading-cli library.'
 readme = "README.md"
-requires-python = ">=3.13"
+requires-python = ">=3.15.2"
 license = "GPL-3.0"
 keywords = ["kepub","epub", "calibre", "ebook","kindle","kobo","speed-reading", "dyslexia", "adhd"]
 authors = [
