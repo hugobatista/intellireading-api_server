@@ -8,3 +8,10 @@ test/test_data/output/*
 .log/*
 dist/*
 act-secrets
+.coverage
+coverage/
+coverage.xml
+htmlcov/
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
