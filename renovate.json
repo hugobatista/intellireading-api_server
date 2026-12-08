@@ -3,8 +3,5 @@
     "github>hugobatista/renovate-orchestrator//presets/base",
     "github>hugobatista/renovate-orchestrator//presets/major-automerge",
     "github>hugobatista/renovate-orchestrator//presets/python"
-  ],
-  "ignoreDeps": [
-    "intellireading-cli"
   ]
 }
