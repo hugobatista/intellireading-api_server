@@ -7,7 +7,7 @@
 [![GitHub - Lint](https://go.hugobatista.com/gh/intellireading-api_server/actions/workflows/lint.yml/badge.svg)](https://go.hugobatista.com/gh/intellireading-api_server/actions/workflows/lint.yml)
 [![GitHub - Test](https://go.hugobatista.com/gh/intellireading-api_server/actions/workflows/test.yml/badge.svg)](https://go.hugobatista.com/gh/intellireading-api_server/actions/workflows/test.yml)
 
-Intellireading API server exposes the [Intellireading CLI Library](https://go.hugobatista.com/gh/intellireading-cli) through FastAPI. It is the backend of the [Intellireading site](https://intellireading.com/). It requires Python 3.13+ (runtime pinned in `.python-version`).
+Intellireading API server exposes the [Intellireading CLI Library](https://go.hugobatista.com/gh/intellireading-cli) through FastAPI. It is the backend of the [Intellireading site](https://intellireading.com/). It requires Python 3.12+ (runtime pinned in `.python-version`).
 
 Example of a text converted to a metaguided text:
 ![Intellireading.com](https://go.hugobatista.com/ghraw/intellireading-www/main/src/img/sample.png) 
