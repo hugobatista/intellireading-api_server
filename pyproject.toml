@@ -170,10 +170,6 @@ omit = [
   "src/intellireading/api_server/__about__.py",
 ]
 
-[tool.coverage.paths]
-intellireading = ["src/intellireading", "*/intellireading-api_server/src/intellireading"]
-tests = ["tests", "*/intellireading-api_server/tests"]
-
 [tool.coverage.report]
 show_missing = true
 skip_covered = false
