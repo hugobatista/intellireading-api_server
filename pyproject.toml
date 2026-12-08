@@ -7,7 +7,7 @@ name = "intellireading-api_server"
 dynamic = ["version"]
 description = 'Intellireading-api_server is a RESTful API server that provides a way to interact with the Intellireading-cli library.'
 readme = "README.md"
-requires-python = ">=3.13"
+requires-python = ">=3.12"
 license = "GPL-3.0"
 keywords = ["kepub","epub", "calibre", "ebook","kindle","kobo","speed-reading", "dyslexia", "adhd"]
 authors = [
@@ -28,6 +28,7 @@ classifiers = [
   "Intended Audience :: Science/Research",
   "Development Status :: 4 - Beta",
   "Programming Language :: Python",
+  "Programming Language :: Python :: 3.12",
   "Programming Language :: Python :: 3.13",
   "Programming Language :: Python :: Implementation :: CPython",
   "Programming Language :: Python :: Implementation :: PyPy",
@@ -43,9 +44,7 @@ dependencies = [
   "opentelemetry-instrumentation-fastapi>=0.50b0",
   "opentelemetry-exporter-otlp>=1.29.0",
   "aiohttp>=3.13.4",
-  # 2.1.2 ships an empty intellireading/__init__.py which breaks the shared
-  # namespace with intellireading.api_server. Pin until upstream fixes it.
-  "intellireading-cli==2.1.1",
+  "intellireading-cli==2.2.2",
 ]
 [tool.hatch.metadata]
 allow-direct-references = true
@@ -164,7 +163,7 @@ ban-relative-imports = "all"
 quote-style = "double"
 
 [tool.coverage.run]
-source_pkgs = ["intellireading", "tests"]
+source = ["src"]
 branch = true
 parallel = true
 omit = [
